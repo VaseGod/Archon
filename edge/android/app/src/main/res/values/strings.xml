@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Archon Edge</string>
+    <string name="title_settings">Agent Settings</string>
+    <string name="label_model_path">Model Path (.task file)</string>
+    <string name="label_task_mode">Task Mode</string>
+    <string name="label_confidence">Confidence Threshold</string>
+    <string name="permission_required">Camera and microphone permissions are required for the agent to function.</string>
+    <string name="agent_initializing">Archon Agent initializing…</string>
+    <string name="agent_running">Archon Agent running</string>
+    <string name="model_path_not_set">Model path not set — open Settings</string>
+</resources>

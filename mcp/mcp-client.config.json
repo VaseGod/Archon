@@ -1,0 +1,33 @@
+{
+  "mcpServers": {
+    "archon-postgres": {
+      "command": "node",
+      "args": ["-r", "ts-node/register", "mcp/servers/postgres.ts"],
+      "env": {
+        "POSTGRES_URL": "${POSTGRES_URL}"
+      },
+      "description": "Archon PostgreSQL MCP Server — read-only database access"
+    },
+    "archon-confluence": {
+      "command": "node",
+      "args": ["-r", "ts-node/register", "mcp/servers/confluence.ts"],
+      "env": {
+        "CONFLUENCE_BASE_URL": "${CONFLUENCE_BASE_URL}",
+        "CONFLUENCE_PAT": "${CONFLUENCE_PAT}"
+      },
+      "description": "Archon Confluence MCP Server — wiki search and read"
+    },
+    "archon-jira": {
+      "command": "node",
+      "args": ["-r", "ts-node/register", "mcp/servers/jira.ts"],
+      "env": {
+        "JIRA_BASE_URL": "${JIRA_BASE_URL}",
+        "JIRA_API_EMAIL": "${JIRA_API_EMAIL}",
+        "JIRA_API_KEY": "${JIRA_API_KEY}"
+      },
+      "description": "Archon Jira MCP Server — issue search, create, comment"
+    }
+  },
+  "_comment": "Copy this file and fill in env vars, or use .env file. Compatible with Claude Desktop, Cline, and OpenClaw.",
+  "_archon_version": "1.0.0"
+}
